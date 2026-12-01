@@ -1,7 +1,6 @@
 Hi there 👋  
 
-I'm **Siqi Chen**, an Information Systems student @ The Ohio State University.  
-Bridging business and technology through data-driven solutions | 💡 Exploring digital innovation and analytical decision-making.  
+I'm **Siqi Chen**, an Computer Science student @ The National University of Singapore.   
 
 ---
 
@@ -19,11 +18,9 @@ Bridging business and technology through data-driven solutions | 💡 Exploring 
 
 ---
 
-### 🧩 My Interests  
-- 🎯 Product & Information Management  
-- 💹 Quantitative Finance  
-- 📊 Data Analytics, Visualization & Data Science  
+### 🧩 My Interests    
+- 📊 LLM, Agent Alogorithm & Data Science  
 - 💻 Web Development  
 - 🌍 International Collaboration  
 
-📫 Reach me: chen.11701@buckeyemail.osu.edu | chensiqi911@gmail.com
+📫 Reach me: siqi.chen@u.nus.edu | chensiqi911@gmail.com
